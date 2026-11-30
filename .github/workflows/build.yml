@@ -149,7 +149,7 @@ jobs:
           else
             echo "EXTRA_PLATFORM_PLUGINS=libqwayland-generic.so" >> "$GITHUB_ENV"
           fi
-          sudo apt-get install -y libxkbcommon-dev libxkbcommon-x11-0 fuse libxcb-cursor-dev libcups2-dev
+          sudo apt-get install -y libxkbcommon-dev libxkbcommon-x11-0 libxcb-cursor-dev libcups2-dev
 
       - name: Set Distribution (mac)
         if: matrix.platform == 'mac'
